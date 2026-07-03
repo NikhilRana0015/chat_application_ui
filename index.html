@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thread — Chat</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <div class="brand">
+            Thread
+            <small>Your conversations</small>
+          </div>
+        </div>
+
+        <div class="search-box">
+          <i class="bi bi-search"></i>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search contacts..."
+          />
+        </div>
+
+        <div class="contact-list" id="contactList"></div>
+      </div>
+
+      <div class="overlay" id="overlay"></div>
+
+      <div class="chat-area">
+        <div class="chat-header">
+          <button class="icon-btn menu-btn" id="menuBtn">
+            <i class="bi bi-list"></i>
+          </button>
+          <div class="avatar" id="chatAvatar">?</div>
+          <div>
+            <div class="chat-name" id="chatName">Select a contact</div>
+            <div class="chat-status" id="chatStatus"></div>
+          </div>
+          <div class="header-icons">
+            <button class="icon-btn"><i class="bi bi-telephone"></i></button>
+            <button class="icon-btn"><i class="bi bi-camera-video"></i></button>
+          </div>
+        </div>
+
+        <div class="messages" id="messages"></div>
+
+        <div class="composer">
+          <button class="icon-btn"><i class="bi bi-paperclip"></i></button>
+          <input
+            type="text"
+            id="messageInput"
+            placeholder="Type a message..."
+          />
+          <button class="send-btn" id="sendBtn">
+            <i class="bi bi-send-fill"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
